@@ -1,0 +1,5 @@
+{
+  "name": "AI Video Generator",
+  "description": "Generate a video from a topic using deep research, script generation, TTS, and image generation.",
+  "requestFramePermissions": []
+}
